@@ -1,0 +1,4 @@
+# promptlint's own source/tests quote attack patterns; examples/ is poisoned on purpose.
+main.go
+main_test.go
+examples
