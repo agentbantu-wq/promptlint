@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "promptlint: scan repos for hidden instructions aimed at AI agents"
+type: software
+authors:
+  - family-names: Sampathi
+    given-names: Shiva
+version: 0.1.0
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/agentbantu-wq/promptlint"
